@@ -1,0 +1,108 @@
+2026-10-19T11:23:28.006+0530 [INFO]  Terraform version: 1.15.5
+2026-10-19T11:23:28.007+0530 [INFO]  Go runtime version: go1.25.10
+2026-10-19T11:23:28.007+0530 [INFO]  CLI args: []string{"C:\\Binary\\terraform.exe", "plan"}
+2026-10-19T11:23:28.013+0530 [INFO]  CLI command args: []string{"plan"}
+2026-10-19T11:23:28.016+0530 [INFO]  backend/local: starting Plan operation
+2026-10-19T11:23:37.217+0530 [INFO]  Terraform version: 1.15.5
+2026-10-19T11:23:37.217+0530 [INFO]  Go runtime version: go1.25.10
+2026-10-19T11:23:37.217+0530 [INFO]  CLI args: []string{"C:\\Binary\\terraform.exe", "init"}
+2026-10-19T11:23:37.217+0530 [INFO]  CLI command args: []string{"init"}
+2026-10-19T11:23:56.628+0530 [WARN]  expired openpgp key from HashiCorp Security (hashicorp.com/security) <security@hashicorp.com>
+2026-10-19T11:23:56.628+0530 [WARN]  expired openpgp key from HashiCorp Security (hashicorp.com/security) <security@hashicorp.com>
+2026-10-19T11:24:30.287+0530 [INFO]  Terraform version: 1.15.5
+2026-10-19T11:24:30.290+0530 [INFO]  Go runtime version: go1.25.10
+2026-10-19T11:24:30.290+0530 [INFO]  CLI args: []string{"C:\\Binary\\terraform.exe", "plan"}
+2026-10-19T11:24:30.305+0530 [INFO]  CLI command args: []string{"plan"}
+2026-10-19T11:24:32.627+0530 [INFO]  backend/local: starting Plan operation
+2026-10-19T11:24:32.680+0530 [INFO]  provider: configuring client automatic mTLS
+2026-10-19T11:24:35.588+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.69.1/windows_amd64/terraform-provider-aws_v6.69.1_x5.exe id=23084
+2026-10-19T11:24:35.609+0530 [INFO]  provider: configuring client automatic mTLS
+2026-10-19T11:24:36.126+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.69.1/windows_amd64/terraform-provider-aws_v6.69.1_x5.exe id=8792
+2026-10-19T11:24:36.128+0530 [INFO]  backend/local: plan calling Plan
+2026-10-19T11:24:36.131+0530 [INFO]  provider: configuring client automatic mTLS
+2026-10-19T11:24:36.476+0530 [INFO]  provider.terraform-provider-aws_v6.69.1_x5.exe: Retrieved credentials: tf_mux_provider="*schema.GRPCProviderServer" tf_rpc=ConfigureProvider @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.76/logging/tf_logger.go:46 @module=aws.aws-base tf_aws.credentials_source=StaticCredentials tf_provider_addr=registry.terraform.io/hashicorp/aws tf_req_id=9d839bdd-6ec3-78a8-4631-4a10eade766d timestamp="2026-10-19T11:24:36.476+0530"
+2026-10-19T11:24:36.597+0530 [INFO]  provider.terraform-provider-aws_v6.69.1_x5.exe: Retrieved caller identity from STS: @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.76/logging/tf_logger.go:46 @module=aws.aws-base tf_mux_provider="*schema.GRPCProviderServer" tf_req_id=9d839bdd-6ec3-78a8-4631-4a10eade766d tf_provider_addr=registry.terraform.io/hashicorp/aws tf_rpc=ConfigureProvider timestamp="2026-10-19T11:24:36.597+0530"
+2026-10-19T11:24:36.651+0530 [WARN]  Provider "registry.terraform.io/hashicorp/aws" produced an invalid plan for aws_instance.first_ec2_terraform, but we are tolerating it because it is using the legacy plugin SDK.
+    The following problems may be the cause of any confusing errors from downstream operations:
+      - .source_dest_check: planned value cty.True for a non-computed attribute
+      - .force_destroy: planned value cty.False for a non-computed attribute
+      - .user_data_replace_on_change: planned value cty.False for a non-computed attribute
+      - .get_password_data: planned value cty.False for a non-computed attribute
+      - .ami: planned value cty.UnknownVal(cty.String) does not match config value cty.StringVal("")
+      - .primary_network_interface: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .private_dns_name_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .secondary_network_interface: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .ebs_block_device: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .enclave_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .network_interface: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .capacity_reservation_specification: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .ephemeral_block_device: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .root_block_device: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .cpu_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .maintenance_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .instance_market_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .metadata_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+2026-10-19T11:24:36.694+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.69.1/windows_amd64/terraform-provider-aws_v6.69.1_x5.exe id=9048
+2026-10-19T11:24:36.697+0530 [INFO]  backend/local: plan operation completed
+2026-10-19T11:24:42.028+0530 [INFO]  Terraform version: 1.15.5
+2026-10-19T11:24:42.028+0530 [INFO]  Go runtime version: go1.25.10
+2026-10-19T11:24:42.028+0530 [INFO]  CLI args: []string{"C:\\Binary\\terraform.exe", "apply"}
+2026-10-19T11:24:42.035+0530 [INFO]  CLI command args: []string{"apply"}
+2026-10-19T11:24:44.237+0530 [INFO]  backend/local: starting Apply operation
+2026-10-19T11:24:44.240+0530 [INFO]  provider: configuring client automatic mTLS
+2026-10-19T11:24:46.283+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.69.1/windows_amd64/terraform-provider-aws_v6.69.1_x5.exe id=10636
+2026-10-19T11:24:46.296+0530 [INFO]  provider: configuring client automatic mTLS
+2026-10-19T11:24:46.746+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.69.1/windows_amd64/terraform-provider-aws_v6.69.1_x5.exe id=24140
+2026-10-19T11:24:46.759+0530 [INFO]  backend/local: apply calling Plan
+2026-10-19T11:24:46.761+0530 [INFO]  provider: configuring client automatic mTLS
+2026-10-19T11:24:47.124+0530 [INFO]  provider.terraform-provider-aws_v6.69.1_x5.exe: Retrieved credentials: tf_mux_provider="*schema.GRPCProviderServer" tf_rpc=ConfigureProvider @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.76/logging/tf_logger.go:46 tf_aws.credentials_source=StaticCredentials tf_provider_addr=registry.terraform.io/hashicorp/aws tf_req_id=68cfb781-d346-9b64-b397-2ffca68d9415 @module=aws.aws-base timestamp="2026-10-19T11:24:47.124+0530"
+2026-10-19T11:24:47.212+0530 [INFO]  provider.terraform-provider-aws_v6.69.1_x5.exe: Retrieved caller identity from STS: @module=aws.aws-base tf_provider_addr=registry.terraform.io/hashicorp/aws @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.76/logging/tf_logger.go:46 tf_mux_provider="*schema.GRPCProviderServer" tf_req_id=68cfb781-d346-9b64-b397-2ffca68d9415 tf_rpc=ConfigureProvider timestamp="2026-10-19T11:24:47.212+0530"
+2026-10-19T11:24:47.277+0530 [WARN]  Provider "registry.terraform.io/hashicorp/aws" produced an invalid plan for aws_instance.first_ec2_terraform, but we are tolerating it because it is using the legacy plugin SDK.
+    The following problems may be the cause of any confusing errors from downstream operations:
+      - .get_password_data: planned value cty.False for a non-computed attribute
+      - .source_dest_check: planned value cty.True for a non-computed attribute
+      - .ami: planned value cty.UnknownVal(cty.String) does not match config value cty.StringVal("")
+      - .user_data_replace_on_change: planned value cty.False for a non-computed attribute
+      - .force_destroy: planned value cty.False for a non-computed attribute
+      - .instance_market_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .secondary_network_interface: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .enclave_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .ephemeral_block_device: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .primary_network_interface: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .capacity_reservation_specification: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .cpu_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .maintenance_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .private_dns_name_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .root_block_device: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .ebs_block_device: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .metadata_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .network_interface: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+2026-10-19T11:24:47.321+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.69.1/windows_amd64/terraform-provider-aws_v6.69.1_x5.exe id=8540
+2026-10-19T11:25:11.008+0530 [INFO]  backend/local: apply calling Apply
+2026-10-19T11:25:11.012+0530 [INFO]  provider: configuring client automatic mTLS
+2026-10-19T11:25:11.359+0530 [INFO]  provider.terraform-provider-aws_v6.69.1_x5.exe: Retrieved credentials: tf_aws.credentials_source=StaticCredentials tf_mux_provider="*schema.GRPCProviderServer" tf_req_id=72b8e53b-2453-3c46-3e36-4636851e2336 tf_rpc=ConfigureProvider @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.76/logging/tf_logger.go:46 @module=aws.aws-base tf_provider_addr=registry.terraform.io/hashicorp/aws timestamp="2026-10-19T11:25:11.359+0530"
+2026-10-19T11:25:11.432+0530 [INFO]  provider.terraform-provider-aws_v6.69.1_x5.exe: Retrieved caller identity from STS: @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.76/logging/tf_logger.go:46 tf_provider_addr=registry.terraform.io/hashicorp/aws tf_rpc=ConfigureProvider @module=aws.aws-base tf_mux_provider="*schema.GRPCProviderServer" tf_req_id=72b8e53b-2453-3c46-3e36-4636851e2336 timestamp="2026-10-19T11:25:11.432+0530"
+2026-10-19T11:25:11.478+0530 [WARN]  Provider "registry.terraform.io/hashicorp/aws" produced an invalid plan for aws_instance.first_ec2_terraform, but we are tolerating it because it is using the legacy plugin SDK.
+    The following problems may be the cause of any confusing errors from downstream operations:
+      - .source_dest_check: planned value cty.True for a non-computed attribute
+      - .ami: planned value cty.UnknownVal(cty.String) does not match config value cty.StringVal("")
+      - .user_data_replace_on_change: planned value cty.False for a non-computed attribute
+      - .force_destroy: planned value cty.False for a non-computed attribute
+      - .get_password_data: planned value cty.False for a non-computed attribute
+      - .enclave_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .ephemeral_block_device: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .primary_network_interface: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .capacity_reservation_specification: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .cpu_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .maintenance_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .private_dns_name_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .root_block_device: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .ebs_block_device: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .metadata_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .network_interface: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .instance_market_options: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+      - .secondary_network_interface: attribute representing nested block must not be unknown itself; set nested attribute values to unknown instead
+2026-10-19T11:25:11.485+0530 [INFO]  Starting apply for aws_instance.first_ec2_terraform
+2026-10-19T11:25:11.551+0530 [ERROR] provider.terraform-provider-aws_v6.69.1_x5.exe: Response contains error diagnostic: tf_resource_type=aws_instance @caller=github.com/hashicorp/terraform-plugin-go@v0.31.0/tfprotov5/internal/diag/diagnostics.go:58 diagnostic_detail="" diagnostic_severity=ERROR tf_provider_addr=registry.terraform.io/hashicorp/aws tf_rpc=ApplyResourceChange @module=sdk.proto diagnostic_summary="creating EC2 Instance: operation error EC2: RunInstances, https response error StatusCode: 400, RequestID: cabc77bf-32d7-40ae-995c-ede4a7400033, api error MissingParameter: The request must contain the parameter ImageId" tf_proto_version=5.11 tf_req_id=e4db4517-d229-8ed4-06d1-86e2393ecfa4 timestamp="2026-10-19T11:25:11.551+0530"
+2026-10-19T11:25:11.557+0530 [ERROR] vertex "aws_instance.first_ec2_terraform" error: creating EC2 Instance: operation error EC2: RunInstances, https response error StatusCode: 400, RequestID: cabc77bf-32d7-40ae-995c-ede4a7400033, api error MissingParameter: The request must contain the parameter ImageId
+2026-10-19T11:25:11.625+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.69.1/windows_amd64/terraform-provider-aws_v6.69.1_x5.exe id=4584
