@@ -11,3 +11,9 @@ override.tf.json
 .terraformrc
 terraform.rc
 .git-broken/
+
+# Plan files and debug logs
+tfplan
+*.tfplan
+terraform_log*.txt
+*.log
